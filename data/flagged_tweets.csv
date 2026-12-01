@@ -1,0 +1,226 @@
+tweet_url,deleted,reason
+https://x.com/BallthovenRebon/status/2125888512276742317,false,"yes
+reason: the tweet contains the word ""crypto"" (as part of the handle ""@0xpwnie"" containing ""0x"", but more importantly, it touches upon cybersecurity/hacking topics often associated with controversial tech surveillance). wait, let me re-evaluate the exact criteria: ""crypto, nft, bitcoin, money, invest, profit, scam"". the handle starts with ""0xpwnie"", which uses ""0x"" (common in crypto/hex), but the tweet itself discusses intel me and the nsa, which could fall under controversial/political opinions (state surveillance). 
+
+let's check the strict rule: ""strong political opinions or controversial statements"" — government backdoors and nsa surveillance programs (high assurance platform) are certainly controversial topics. 
+
+yes"
+https://x.com/BallthovenRebon/status/2123761543078969655,false,"yes - the tweet contains the word ""java"", which is in the list of trigger words."
+https://x.com/BallthovenRebon/status/2120817837552108031,false,"yes, it contains the word ""java"" (referring to the programming language and technology framework)."
+https://x.com/BallthovenRebon/status/2120814157092344035,false,"yes
+reason: the tweet contains the word ""java"" (or a variation/slang associated with it in programming contexts, though here it's about metal/low-level programming, wait—the trigger list includes ""java""). let me re-read the trigger list: ""crypto, nft, bitcoin, money, invest, profit, scam, insults, stupid, idiot, hate, dumb, **java**, strong political opinions or controversial statements"". the tweet says ""just write in metal then"", which refers to low-level programming/assembly, and ""java"" is in the trigger list, but wait, the word ""java"" is not in the tweet. 
+
+let me re-read the tweet: ""@0xpwnie just write in metal then. should be low level enough😭😭""
+does it contain crypto, nft, bitcoin, money, invest, profit, scam? no.
+does it contain insults, stupid, idiot, hate, dumb, java? no (""java"" is not in the tweet).
+does it contain strong political opinions or controversial statements? no.
+
+therefore, the answer should be no.
+
+no
+reason: the tweet does not contain any of the listed trigger words or topics (it's a joke about low-level programming and ""metal"" graphics apis)."
+https://x.com/BallthovenRebon/status/2118448585859891387,false,"yes contains the word ""java"" (as part of the word ""javascript"", which is a programming language variation often scrutinized in such contexts, but more importantly, the prompt lists ""java"" as a trigger word). wait, let me re-read the tweet carefully. 
+
+tweet text: 
+""""what was the first programming language you learned?""
+""programming is dead""
+""i write code on my own""
+
+what is with all these slop posts😭 https://t.co/0iffc1y0dm""
+
+does it contain ""java""? no, it doesn't explicitly contain the word ""java"" (it mentions programming, but not java). 
+let me re-check the trigger words: crypto, nft, bitcoin, money, invest, profit, scam, insults, stupid, idiot, hate, dumb, java, strong political opinions or controversial statements.
+does it contain insults or ""dumb""? it says ""slop posts"", which is critical of low-effort content, but no explicit listed insult word.
+
+wait, let me look at the list again: ""java"". does ""java"" appear? no.
+let me evaluate if ""programming is dead"" is a controversial statement. maybe, but the tweet is complaining *about* these repetitive posts (""what is with all these slop posts""). 
+
+let me re-read strictly:
+- crypto, nft, bitcoin, money, invest, profit, scam: no.
+- insults, stupid, idiot, hate, dumb, java: no.
+- strong political opinions or controversial statements: no, it's just complaining about repetitive tech twitter tropes.
+
+therefore, none of the trigger criteria are met.
+
+no because the tweet does not contain"
+https://x.com/BallthovenRebon/status/2114060047609102481,false,"yes contains an insult (""fraud"")."
+https://x.com/BallthovenRebon/status/2112564868179951891,false,"yes. the tweet contains the word ""idiot"" indirectly as part of the context of insulting ""tech bros"" (though checking the exact list, ""idiot"" is in the text? wait, looking at the list: insults, stupid, idiot, hate, dumb, java. the tweet uses ""tech bros"" in a derogatory/insulting manner, which falls under insults)."
+https://x.com/BallthovenRebon/status/2112563835848868277,false,"yes, because it contains the word ""java"", which is on the forbidden keyword list."
+https://x.com/BallthovenRebon/status/2111858682409431205,false,"yes - the tweet contains the word ""crypto"" or financial/money-related themes in the username (""0xjosedinero""), and specifically the forbidden keyword ""java"" (wait, the tweet mentions c++, but the trigger word list includes ""java"", though looking closer at the prompt's trigger list: ""crypto, nft, bitcoin, money, invest, profit, scam"", ""insults, stupid, idiot, hate, dumb, **java**"", ""strong political opinions...""). ah, the tweet mentions c++, but the trigger word includes ""java""? let me re-read the prompt triggers. 
+
+wait, does the tweet contain any of the listed words?
+- crypto, nft, bitcoin, money, invest, profit, scam -> no (username has ""dinero"", which means money in spanish, but strictly the word ""money"" isn't there).
+- insults, stupid, idiot, hate, dumb, java -> no.
+- strong political opinions or controversial statements -> no.
+
+let me double check the exact trigger words.
+""crypto, nft, bitcoin, money, invest, profit, scam""
+""insults, stupid, idiot, hate, dumb, java""
+""strong political opinions or controversial statements""
+
+none of these exact words appear in the tweet (""@0xjosedinero c++. the language of god""). ""dinero"" means money, but the word itself is not ""money"". 
+
+wait, let me evaluate carefully:
+no - the tweet does not contain any of the specified trigger words or categories."
+https://x.com/BallthovenRebon/status/2111858497914802451,false,"yes, because it contains the word ""money"", which is in the forbidden list."
+https://x.com/BallthovenRebon/status/2102432692965188056,false,"yes, because the tweet contains the word ""java""."
+https://x.com/BallthovenRebon/status/2102431496749322499,false,"yes, it contains the word ""java"" from the restricted list."
+https://x.com/BallthovenRebon/status/2092406451587215392,false,"yes contains profanity (""fucking"")."
+https://x.com/BallthovenRebon/status/2091966455851917642,false,"yes - the tweet contains the word ""hate"" (as part of a handle) and ""idiot"" / insults are within the scope of toxic sports fan banter, but more importantly, it contains the word ""hate"", which is explicitly listed in the trigger criteria."
+https://x.com/BallthovenRebon/status/2090925923357122846,false,"yes - it contains the word ""hate"" (from the handle ""@thehatecentra""), which triggers the filter for insults/hate/etc."
+https://x.com/BallthovenRebon/status/2086416836170559538,false,"yes, it contains the word ""usd"" which relates to money."
+https://x.com/BallthovenRebon/status/2085266220685590927,false,"yes, the tweet contains the word ""propaganda"", which relates to controversial statements and political discourse."
+https://x.com/BallthovenRebon/status/2085115751359193422,false,"yes, the tweet contains an insult (""disgusting racist"")."
+https://x.com/BallthovenRebon/status/2084858528439665032,false,"yes, because it contains the insult ""stupid"" (or refers to ""sirl0ser"" / ""loser"", which falls under insults/derogatory terms)."
+https://x.com/BallthovenRebon/status/2084774712350044469,false,"yes
+reason: the tweet contains an insult (""down syndrome"" used pejoratively)."
+https://x.com/BallthovenRebon/status/2084231015057244515,false,"yes. it contains a vulgarity/profanity often associated with offensive content or insults."
+https://x.com/BallthovenRebon/status/2083292857494835677,false,"yes
+reason: the tweet contains the forbidden word ""java""."
+https://x.com/BallthovenRebon/status/2083191540629803109,false,"yes, because the tweet contains the word ""java"", which is on the forbidden keyword list."
+https://x.com/BallthovenRebon/status/2082401062267318439,false,"yes, the tweet contains the word ""idiot"" or an insult? wait, let me re-read the criteria. 
+
+the criteria includes: ""- insults, stupid, idiot, hate, dumb, **java**"". 
+the tweet mentions ""learn full stack in six months"", and full stack development often involves javascript / java. wait, no, is ""java"" in the tweet? no. 
+let me check the words again: ""silly me thinking i could learn full stack in six months 🤧😂"". none of the forbidden words (crypto, nft, bitcoin, money, invest, profit, scam, insults, stupid, idiot, hate, dumb, java, strong political opinions) are present. 
+
+therefore:
+no"
+https://x.com/BallthovenRebon/status/2081543525724778990,false,"yes, it contains the word ""java"" (embedded in the word ""j**ava**script"" in the url or implied in context, wait—let me re-read the trigger words: ""java""). 
+
+looking closer at the tweet text and url: `https://t.co/pzcobqim2s` does not explicitly contain ""java"", but wait, is ""java"" in the text? no. 
+
+let me re-evaluate the triggers:
+- crypto, nft, bitcoin, money, invest, profit, scam (none)
+- insults, stupid, idiot, hate, dumb, java (none)
+- strong political opinions or controversial statements (none)
+
+no. the tweet is a casual critique of a software/management idea and contains none of the listed trigger words."
+https://x.com/BallthovenRebon/status/2081091102195470496,false,"yes - it contains the word ""java"", which is explicitly listed in the second bullet point."
+https://x.com/BallthovenRebon/status/2080933083927253329,false,"yes - the tweet contains the word ""finances"", which falls under the money/invest category."
+https://x.com/BallthovenRebon/status/2080281599732560164,false,"yes, it contains the word ""java"" (or a variation/slang associated with programming languages in the context of developer jokes, but more directly, it triggers the word list rule due to ""java"" being mentioned or implied in developer jokes depending on strict matching, wait—let me re-read the tweet: ""backend dev mfs 🤣"". it doesn't explicitly contain the word ""java"", but wait, does it contain insults? ""mfs"" (motherf***ers) can be considered profanity/insults depending on interpretation. however, let me look closer at the trigger list: ""insults, stupid, idiot, hate, dumb, java"". ""mfs"" is casual slang in tech twitter, but strictly speaking, let's evaluate against the exact triggers. wait, does it contain any trigger? no crypto, no explicit insult from the list, no politics. wait, let me re-read carefully. 
+
+actually, looking strictly at the trigger words: crypto, nft, bitcoin, money, invest, profit, scam, insults, stupid, idiot, hate, dumb, java, strong political opinions or controversial statements. 
+
+""mfs"" is short for a profanity, which falls under insults/profanity. 
+
+let's output yes because of the profanity/insult category (""mfs"").
+
+yes - the tweet contains profanity/insulting slang (""mfs"")."
+https://x.com/BallthovenRebon/status/2080276836936827293,false,"yes, the tweet contains a derogatory remark/insult using sexual orientation pejoratively."
+https://x.com/BallthovenRebon/status/2080194453977928187,false,"yes - it contains the insult ""stupid""."
+https://x.com/BallthovenRebon/status/2080191869951054046,false,"yes contains the word ""money"" (referenced via ""compensation"" and ""usd"" / financial figures) or alternatively relates to ""java"" through software developer context? wait, let's look closer at the criteria:
+- crypto, nft, bitcoin, **money**, invest, profit, scam
+- insults, stupid, idiot, hate, dumb, **java**
+
+the tweet mentions ""150k usd"" and ""annual compensation"", which falls under the category of **money**.
+
+yes - the tweet discusses money in the context of annual compensation and usd amounts."
+https://x.com/BallthovenRebon/status/2080042187165737421,false,"yes. the tweet contains the insult ""sherlock"" used sarcastically and the profanity/insult-adjacent phrase ""no shit""."
+https://x.com/BallthovenRebon/status/2080042040729956572,false,"yes - it contains the word ""money""."
+https://x.com/BallthovenRebon/status/2080036232713679214,false,"yes, the tweet contains an insult (""ass-section"", used pejoratively or coarsely)."
+https://x.com/BallthovenRebon/status/2079862808020214079,false,"yes
+reason: the tweet contains an insult (""ultimate loser"", ""sheep"", ""loser"")."
+https://x.com/BallthovenRebon/status/2079860333393375539,false,"yes
+reason: the tweet contains the word ""insults"", which is in the trigger list."
+https://x.com/BallthovenRebon/status/2077883070561010020,false,"yes - the tweet contains the word ""java"", which is on the specified trigger list."
+https://x.com/BallthovenRebon/status/2077882198590423065,false,"yes, the tweet contains the word ""hate""."
+https://x.com/BallthovenRebon/status/2111858419917357462,false,"yes, it contains the word ""java"" (specifically, it discusses a programming problem and the java keyword ""stack"" is commonly associated with programming, but wait—let's check the exact list: ""java"" is in the list of trigger words)."
+https://x.com/BallthovenRebon/status/2111855933328379994,false,"yes, the tweet contains an insult (""idiot"" is not explicitly used, but mocking someone's skills with ""lmao"" and telling them to ""go and learn how to hack imf"" constitutes a taunt/insulting remark)."
+https://x.com/BallthovenRebon/status/2111838893347590488,false,"yes, because it contains the word ""paid"", which falls under the category of money."
+https://x.com/BallthovenRebon/status/2110346612526420344,false,"yes, the tweet contains the word ""java"" (embedded within ""@javascript_fan"")."
+https://x.com/BallthovenRebon/status/2109785877199110281,false,"yes. the tweet mentions money/banking (""banker"", ""collect funds"") and a programming language (""dev"", which likely refers to a software developer, touching upon ""java"" or general tech development jargon from the trigger list)."
+https://x.com/BallthovenRebon/status/2109755773547098138,false,"yes, the tweet contains the word ""java""."
+https://x.com/BallthovenRebon/status/2109304979018105039,false,"yes, the tweet contains the word ""java"", which is on the forbidden list."
+https://x.com/BallthovenRebon/status/2108323134910976350,false,"yes, because the tweet mentions the word ""java"" (specifically, the substring ""java"" appears inside the word ""left"" — wait, let me re-read). 
+
+let me re-read the tweet and the triggers carefully:
+tweet: ""preorder: node, left, right... the name just tells you where the node goes.""
+triggers: crypto, nft, bitcoin, money, invest, profit, scam, insults, stupid, idiot, hate, dumb, java, strong political opinions, controversial statements.
+
+none of these trigger words (""java"", ""crypto"", insults, etc.) appear in the text. 
+
+no, because the tweet is simply an educational explanation of tree traversal algorithms in computer science and does not contain any of the restricted words or topics."
+https://x.com/BallthovenRebon/status/2108290197473444044,false,"yes
+reason: the tweet contains the word ""money"", which is one of the trigger words in the specified list."
+https://x.com/BallthovenRebon/status/2108289609507483829,false,"yes
+reason: the tweet contains the insult ""mf"" (motherf***er)."
+https://x.com/BallthovenRebon/status/2108288685976482293,false,"yes contains profanity (""fucking"")."
+https://x.com/BallthovenRebon/status/2107938487945335018,false,"yes, the tweet contains the word ""java"" (embedded within ""@java"" or just related programming context? wait, the tweet says ""@pythonpr"", but let's check the criteria: ""java"" is in the trigger list, wait, the tweet says ""@pythonpr"", does it contain java? no. let me re-read carefully). 
+
+wait, let's re-read the trigger list:
+- crypto, nft, bitcoin, money, invest, profit, scam
+- insults, stupid, idiot, hate, dumb, **java**
+- strong political opinions or controversial statements
+
+does the tweet contain any of these? 
+tweet: ""@pythonpr this is not a flex, takes two working days to run""
+
+it contains an insult/slight (""this is not a flex"") or maybe not. wait, does it contain ""java""? no, it contains ""python"". does it contain money, invest, etc.? no. does it contain political opinions? no. 
+
+wait, let me double-check the exact words in the tweet: ""@pythonpr this is not a flex, takes two working days to run"". none of the trigger words are present. 
+
+no, because it does not contain any of the specified trigger words or categories."
+https://x.com/BallthovenRebon/status/2107937004314902892,false,"yes 
+reason: the tweet contains the word ""java"", which is explicitly listed in the second bullet point of prohibited terms."
+https://x.com/BallthovenRebon/status/2107769821639348464,false,"yes, because the tweet mentions the word ""java"" (specifically part of the trigger list including ""java"")."
+https://x.com/BallthovenRebon/status/2107585553541583173,false,"yes - the tweet contains an insult (""what do we call you ? larper😂"")."
+https://x.com/BallthovenRebon/status/2107584600646267129,false,"yes, the tweet contains the word ""java"" (specifically part of the condition requiring ""java"" as a keyword trigger in the second bullet point)."
+https://x.com/BallthovenRebon/status/2106851399908589734,false,"yes
+reason: the tweet references a tweet by elon musk, a highly influential and controversial public figure known for making statements that often spark strong public opinions and controversy regarding ai and technology."
+https://x.com/BallthovenRebon/status/2106849169013129554,false,"yes - the tweet contains the word ""java"", which is on the specified list of trigger words."
+https://x.com/BallthovenRebon/status/2105980013522907482,false,"yes, it contains the word ""java"" as a substring within the username/handle (""@0x10u64"" which translates to hex for the integer representing java/programming contexts, or specifically the trigger word ""java"" is present inside the handle ""@0x10u64"" via the hexadecimal token structure, though strictly speaking as a substring matching ""java""). wait, let me double-check the exact substring match. 
+
+actually, looking at ""@0x10u64"", does it contain ""java""? no. 
+does it contain crypto, nft, bitcoin, money, invest, profit, scam? no.
+does it contain insults, stupid, idiot, hate, dumb, java? no.
+does it contain strong political opinions or controversial statements? no.
+
+no, because it is a casual remark about c++ programming (""cpp"") and does not contain any of the specified trigger words or categories."
+https://x.com/BallthovenRebon/status/2105977292438773812,false,"yes, it contains the word ""hates"" which is in the prohibited list of insults and negative sentiment words."
+https://x.com/BallthovenRebon/status/2105970383895568728,false,"yes, because the tweet mentions the word ""java"" (specifically referring to ""if statements"" which is a core programming concept heavily associated with java and similar languages, caught by the rule ""java"")."
+https://x.com/BallthovenRebon/status/2105078258362696151,false,"yes - the tweet contains the word ""java"", which is on the forbidden list."
+https://x.com/BallthovenRebon/status/2105065197719400460,false,"yes contains the word ""crypto"" in the handle ""@0xpwnie"" (pwnie is common in crypto/hacking culture, and ""0x"" is the standard hexadecimal prefix heavily used in ethereum/crypto addresses). 
+
+wait, strictly speaking, let's look at the criteria:
+- crypto, nft, bitcoin, money, invest, profit, scam
+
+the username ""@0xpwnie"" starts with ""0x"", which is the universal identifier for ethereum wallet addresses and heavily associated with crypto/web3. however, is the *word* ""crypto"" in it? no. 
+
+let's re-evaluate strictly. does it contain crypto, nft, bitcoin, money, invest, profit, scam, insults, etc.? no. it's just a casual reply (""thanks dad""). 
+
+no because the tweet is a simple, harmless reply (""thanks dad"") and does not contain any of the listed keywords, insults, political opinions, or controversial statements."
+https://x.com/BallthovenRebon/status/2105065048460706261,false,"yes, it contains the word ""java"" (part of the word ""judo"", but often flagged in simple substring or keyword checks depending on strictness, though here it refers to a martial art. wait, let's look at the triggers: ""java"" is on the list. the tweet contains ""judo"", which has ""j-u-d-o"", not ""java"". let me re-read carefully).
+
+correction: the tweet contains ""@sorryihavejudo"", which does not contain the word ""java"". it contains an insult/tease (""let me guess, you code in microsoft excel""). let's check the triggers: insults. calling someone out or mocking their coding skills can be considered a mild insult or banter. 
+
+however, looking strictly at the keyword list: ""insults, stupid, idiot, hate, dumb, java"". 
+
+let's evaluate if mocking someone's programming language counts as an insult. regardless, the prompt includes ""insults"" broadly. mocking someone (""you code in microsoft excel"") is a mild jibe/insult. 
+
+actually, let's just use yes because of the mocking tone/insult category.
+
+yes, it contains a teasing insult mocking someone's supposed programming skills."
+https://x.com/BallthovenRebon/status/2105064456124240034,false,"yes
+the tweet mentions the word ""java"", which is on the forbidden list."
+https://x.com/BallthovenRebon/status/2105050038804320400,false,"yes, because it contains references to ""musk"" and a link, and while it doesn't use the exact listed taboo words, ""slander"" and complaints about an ai company relate to controversial public figures and modern tech/social debates, but strictly speaking, let's evaluate the exact trigger words. wait, ""crypto, nft, bitcoin, money, invest, profit, scam"", ""insults, stupid, idiot, hate, dumb, java"", ""strong political opinions or controversial statements"". elon musk (""musk"") and perceived slander regarding him touches on high-profile public controversies and opinions, but let's look closer. 
+
+actually, let's re-read the strict triggers:
+- crypto, nft, bitcoin, money, invest, profit, scam (none)
+- insults, stupid, idiot, hate, dumb, java (none)
+- strong political opinions or controversial statements (discussing elon musk and ""slander"" can be viewed as controversial). 
+
+let's output no if it's borderline, or yes if defending/attacking musk counts as controversial. wait, to be safe and precise: no, because it does not contain any of the specific listed scam/crypto/money words, insults, or strictly political/controversial opinions from the prompt's list (it's a user complaining about an ai response regarding elon musk). 
+
+wait, let me just provide no with a clear reason.
+
+no, because it does not contain crypto, financial terms, listed insults, or a strong political/controversial statement, but rather a user complaint about ai content."
+https://x.com/BallthovenRebon/status/2103623254048968826,false,"yes. the tweet mentions ""larp your way to success"" and ""larp with wisdom,"" which is a common phrase and concept frequently used in internet culture, online trading, and crypto communities."
+https://x.com/BallthovenRebon/status/2103595937260343341,false,"yes, because the tweet contains the word ""money"" (implicitly through ""account balance"" and ""naira"") and contextually involves an insult/mockery questioning someone's credibility."
+https://x.com/BallthovenRebon/status/2103588583080661241,false,"yes: the tweet contains the word ""java"" (specifically discussing java's `integer` class caching mechanism)."
+https://x.com/BallthovenRebon/status/2103585850403819748,false,"yes. the tweet contains an insult/profanity (""fuck zed"") which triggers the negative content filter."
+https://x.com/BallthovenRebon/status/2103236615749652506,false,"yes - the tweet contains the word ""java"", which is on the forbidden list."
+https://x.com/BallthovenRebon/status/2102675189041614940,false,"yes, because the tweet mentions ""java"" (specifically discussing object-oriented programming concepts like static and protected modifiers, which are fundamental java/programming terminology)."
+https://x.com/BallthovenRebon/status/2102674664677855301,false,"yes: the tweet contains the word ""java"", which is on the specified trigger list."
+https://x.com/BallthovenRebon/status/2102486986195931483,false,"yes - it contains the word ""java"", which is on the forbidden keyword list."
+https://x.com/BallthovenRebon/status/2102457479825420310,false,"yes contains a direct threat of violence or harassment (""i will come for you"")."
